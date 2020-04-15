@@ -15,3 +15,6 @@ Make a button with icon at the right side. Like Options button.
 Make text only button. Literally only text. No border, no nothing. But can have an icons in booth sides.
 
 Once you have all possible kinds of buttons, you can start to work on spacing them.
+
+[How to Design Flexible Button Components in Figma | UX / UI Design](https://www.youtube.com/watch?v=9xBahCYnzlA)
+
