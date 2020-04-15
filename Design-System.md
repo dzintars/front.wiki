@@ -1,6 +1,8 @@
 https://uxdesign.cc/ui-cheat-sheets-buttons-7329ed9d6112
 https://medium.com/eightshapes-llc/buttons-in-design-systems-eac3acf7e23
 
+In order to come up with good naming conventions and organization for CSS classnames it is worth to invest a little bit time into some designing tool. Before you even start to code.
+
 Create single set of buttons with all shapes. Most likely you will have 2 basic shapes: an rectangle and rounded. Make them of "middle" size of your choice. Like `26px`. In reality, most likely you will use `rem's` to define button size, but in design software use `px`.
 You can make the same set also as simple line/ghost/outline buttons.
 Make a set with and without icons. Probably good idea is to use some square shape icon as it will allow to better "feel" it in rounded shape button.
