@@ -18,3 +18,4 @@ Once you have all possible kinds of buttons, you can start to work on spacing th
 
 [How to Design Flexible Button Components in Figma | UX / UI Design](https://www.youtube.com/watch?v=9xBahCYnzlA)
 
+[Creating atomic components in Figma](https://www.figma.com/blog/creating-atomic-components-in-figma/)
