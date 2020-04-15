@@ -23,3 +23,5 @@ Once you have all possible kinds of buttons, you can start to work on spacing th
 [Building a Design System with Figma at littleBits](https://blog.prototypr.io/building-a-design-system-with-figma-at-littlebits-17edff8f4236)
 
 [Creating atomic components in Figma](https://www.figma.com/blog/creating-atomic-components-in-figma/)
+
+Hover and Focus should have the same color, but with constrain that Focus has additional indicator like a focus ring.
